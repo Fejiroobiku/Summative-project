@@ -1,0 +1,4 @@
+# Create a file with lots of repetition
+for i in {1..20}; do
+  echo "NORMAL OPERATION - Temperature: 45.2°C, Pressure: 101.3kPa" >> test2.log
+done

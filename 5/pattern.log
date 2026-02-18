@@ -1,0 +1,5 @@
+# Create highly compressible data
+printf "ERROR ERROR ERROR WARNING WARNING NORMAL NORMAL NORMAL " > pattern.log
+for i in {1..50}; do
+  printf "REPEATED_PATTERN REPEATED_PATTERN " >> pattern.log
+done

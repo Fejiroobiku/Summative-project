@@ -1,0 +1,10 @@
+[2026-02-18 08:00:01] SENSOR: Temperature=45.2°C, Pressure=101.3kPa, Status=NORMAL
+[2026-02-18 08:00:05] SENSOR: Temperature=45.3°C, Pressure=101.4kPa, Status=NORMAL
+[2026-02-18 08:00:10] SENSOR: Temperature=45.8°C, Pressure=102.1kPa, Status=WARNING
+[2026-02-18 08:00:15] ERROR: CONVEYOR_1 speed exceeds threshold! Current=125rpm, Max=120rpm
+[2026-02-18 08:00:16] ACTION: Reducing conveyor speed to 115rpm
+[2026-02-18 08:00:20] SENSOR: Temperature=46.1°C, Pressure=102.5kPa, Status=CRITICAL
+[2026-02-18 08:00:21] ALARM: Temperature critical! Cooling system activated
+[2026-02-18 08:00:25] SENSOR: Temperature=45.9°C, Pressure=102.3kPa, Status=WARNING
+[2026-02-18 08:00:30] SENSOR: Temperature=45.5°C, Pressure=101.9kPa, Status=NORMAL
+[2026-02-18 08:00:35] INFO: System check complete. All systems operational.

@@ -1,0 +1,3 @@
+echo "ERROR: Motor temperature high" > test1.log
+echo "WARNING: Conveyor speed unstable" >> test1.log
+echo "INFO: System check passed" >> test1.log
