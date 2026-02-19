@@ -200,3 +200,11 @@ echo "test data" > test.txt
 ./huffman compress test.txt
 ./huffman decompress
 ./huffman verify test.txt
+
+
+
+#  VIDEO LINKS 
+# Video 1  https://www.loom.com/share/69978f0fec4a4598b3b482d066704135
+# VIDEO 2  https://www.loom.com/share/37543dec71474b12b22376929cf2947f
+# VIDEO 3  https://www.loom.com/share/dfd9dda3f0b94974bee672fad40f8ce8
+ 
